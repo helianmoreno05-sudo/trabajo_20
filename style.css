@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+.caja {
+    background-color: white;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    border: 2px solid black;
+    border-radius: 12px;
+}
+
+h1 {
+    margin-top: 0;
+    font-weight: normal;
+}
+
+.fila {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input {
+    width: 90px;
+}
+
+button {
+    padding: 10px 25px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+#resultado {
+    color: green;
+    font-size: 18px;
+}
